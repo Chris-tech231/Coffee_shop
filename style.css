@@ -1,0 +1,122 @@
+/* GENERAL LAYOUT */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #e5dbff;
+}
+
+.container {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* LEFT MENU PANEL */
+.menu-panel {
+    width: 30%;
+    background: #6a4fbf;
+    padding: 20px;
+    border-radius: 15px;
+    color: white;
+}
+
+.category-title {
+    font-size: 20px;
+    margin-top: 10px;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.5);
+    padding-bottom: 5px;
+}
+
+/* PRODUCT CARD */
+.product-card {
+    background: #8954d9;
+    padding: 15px;
+    border-radius: 12px;
+    margin: 10px 0;
+    color: white;
+    box-shadow: 0 3px 7px rgba(0,0,0,0.2);
+}
+
+.product-card input[type="number"] {
+    width: 50px;
+    padding: 6px;
+    border-radius: 5px;
+    border: none;
+    margin-top: 5px;
+}
+
+.btn-add {
+    margin-top: 8px;
+    width: 100%;
+    padding: 8px;
+    border: none;
+    background: #ffe066;
+    color: #333;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.btn-add:hover {
+    background: #ffdd4d;
+}
+
+/* CURRENT ORDER PANEL */
+.order-panel {
+    flex: 1;
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.order-title {
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+/* BUTTON STYLES */
+.btn {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-remove {
+    background: #ff6b6b;
+    color: white;
+}
+
+.btn-remove:hover {
+    background: #ff4d4d;
+}
+
+.btn-clear {
+    background: #868e96;
+    color: white;
+}
+
+.btn-clear:hover {
+    background: #6c757d;
+}
+
+.btn-checkout {
+    background: #51cf66;
+    color: white;
+    padding: 10px 15px;
+}
+
+.btn-checkout:hover {
+    background: #40c057;
+}
+
+/* INPUT DESIGN */
+input[type="text"], select {
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #aaa;
+    margin-right: 10px;
+}
